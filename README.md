@@ -25,4 +25,4 @@ O Lista de Compras é um aplicativo desenvolvido para facilitar a organização 
 ## Identificação do aluno
 **Nome:** Arthur Montijo
 
-**Turma:** 3º ano
+**Turm
